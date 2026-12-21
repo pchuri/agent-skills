@@ -1,15 +1,11 @@
 ---
 name: kakaotalk-mac
 description: Query macOS KakaoTalk local SQLite DB (messages, chat rooms, photos) and send messages with confirmation via kakaocli. Use to search KakaoTalk chat history, inspect chat rooms, download photo attachments from CDN, or send messages after user approval.
-version: 1.0.0
-requires:
-  binaries:
-    - kakaocli
-  platform: darwin
-tags:
-  - messaging
-  - kakaotalk
-  - korea
+metadata:
+  version: "1.0.0"
+  required-binaries: "kakaocli"
+  platform: "darwin"
+  tags: "messaging, kakaotalk, korea"
 ---
 
 # KakaoTalk Mac CLI Skill (`kakaotalk-mac`)

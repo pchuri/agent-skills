@@ -1,17 +1,10 @@
 ---
 name: samsung-call-transcribe
 description: Pull call recordings from a Samsung Galaxy (Android) phone over USB debugging (adb) and transcribe them using native multimodal audio listening (recommended) or local Whisper (whisper-cli fallback). Use when transcribing phone calls, reviewing discussion contents, or creating meeting notes from call audio.
-version: 1.1.0
-requires:
-  binaries:
-    - adb
-tags:
-  - audio
-  - transcription
-  - multimodal
-  - whisper
-  - samsung
-  - android
+metadata:
+  version: "1.1.0"
+  required-binaries: "adb"
+  tags: "audio, transcription, multimodal, whisper, samsung, android"
 ---
 
 # Samsung Call Recording Transcription (`samsung-call-transcribe`)
